@@ -1,0 +1,2 @@
+NAS LIFE Ver.0.1
+ZIPを展開し、全ファイルを同じ公開フォルダに配置してください。GitHub PagesなどHTTPS対応の静的ホスティングでindex.htmlを公開し、iPhoneのSafariで開いて共有→ホーム画面に追加。初回オンライン読込後、オフライン利用可能。PCではindex.htmlを直接開いて試せますがPWA機能はHTTPSまたはlocalhostが必要です。データはブラウザのlocalStorageに保存され、端末間同期はありません。Safariとホーム画面アプリ間で保存領域が異なる場合があります。定期的に設定からJSONを保存してください。
